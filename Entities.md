@@ -1,0 +1,2 @@
+## Definition
+As [AlchemyAPI](http://www.alchemyapi.com/products/alchemylanguage/entity-extraction) page implies, an Entity is a noun that can represent a person, country, organization etc. The full list o all available Entities known by the API can viewed [here](http://www.alchemyapi.com/api/entity/types).
