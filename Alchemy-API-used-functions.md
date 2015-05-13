@@ -1,5 +1,5 @@
 ## About
-This page presents the function used in the Licenta project from the AlchemyAPI framework.
+This page presents the functions used in the Licenta project from the AlchemyAPI framework.
 
 ## Entity Extraction Function
 
