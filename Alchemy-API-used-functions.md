@@ -8,7 +8,7 @@ The [entity extraction function](http://www.alchemyapi.com/api/entity/proc.html)
 * **HTMLGetRankedNamedEntities** - extracts the Entities from a given local html document
 * **TextGetRankedNamedEntities** - extracts the Entities from a given local text document
 
-In the project I have used the **URLGetRankedNamedEntities**, because I will supply the application with the history links of the user's navigation. The call of this function returns a response in one of the four available formats: **XML** (the default one), **JSON**, **RDF** and **Microformats**.
+In the project I have used the **URLGetRankedNamedEntities**, because I will supply the application with the the user's navigation history url links. The call of this function returns a response in one of the four available formats: **XML** (the default one), **JSON**, **RDF** and **Microformats**.
 
 I will present only a part of the fields returned in the response of the **URLGetRankedNamedEntities** method. All of these fields relate to a single detected Entity. The full list of fields is presented near the end of [this](http://www.alchemyapi.com/api/entity/urls.html#rurl) page:
 
