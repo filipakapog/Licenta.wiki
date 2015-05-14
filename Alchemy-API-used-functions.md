@@ -17,7 +17,7 @@ I will present only a part of the fields returned in the response of the **URLGe
 * **url** - The requested url, given as parameter to the method
 * **type** - The Entity type, e.g. Company, Person, Organization etc.
 * **relevance** - How well does the Entity fits in the context present on the url page. How much does it relates to what it is been discussed on the url page
-* **count** - The number of occurences of the idetified Entity
+* **count** - The number of occurrences of the identified Entity
 * **text** - The Entity name, e.g. "Santa Rosa County"
 * **disambiguated** - Gives additional information when a confusion might occur, e.g. "Michael Jackson the singer or just a person which has the same name". The additional information contains references to knowledge bases such as dbpedia, yago, freebase etc.
 
