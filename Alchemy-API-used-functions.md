@@ -3,7 +3,7 @@ This page presents the functions used in the Licenta project from the AlchemyAPI
 
 ## Entity Extraction Function
 
-The [entity extraction function](http://www.alchemyapi.com/api/entity/proc.html) supports three HTTP methods:
+The [**Entity Extraction Function**](http://www.alchemyapi.com/api/entity/proc.html) supports three HTTP methods:
 * **URLGetRankedNamedEntities** - extracts the Entities from a given available web page
 * **HTMLGetRankedNamedEntities** - extracts the Entities from a given local html document
 * **TextGetRankedNamedEntities** - extracts the Entities from a given local text document
